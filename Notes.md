@@ -63,6 +63,7 @@
 					® Проект добавился
 					® Проект выгрузился
 					® Проект загрузился
+                                        ® [Sample](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs)
 	• Release 1.1
 		○ Tasks:
 			○ Investigate:
