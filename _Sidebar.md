@@ -1,5 +1,5 @@
-#User docs:
-#Development docs:
+**User docs:**
+**Development docs:**
 * Releases planning
   * [v 1.0](https://github.com/iivchenko/ReConfiger/wiki/Release-v-1.0-planning)
     * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
