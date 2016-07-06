@@ -2,7 +2,8 @@
  * **Investigate:**
    * How to create menus for VS extensions
    * How to create tool windows for VS extensions
-   * Handle events of Solution [load\unloadОтлов, open\close](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
+   * Handle events of Solution [load\unload, open\close](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
+   * Handle Build Configuration events project item set or unset from build
    * Read\Write Solution build configuration
    * How to create VIX package
    * Do we need install shield installer 
