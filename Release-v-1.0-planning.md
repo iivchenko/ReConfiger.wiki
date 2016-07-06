@@ -54,3 +54,6 @@
      * Project added
      * Project unloaded
      * Project loaded
+ * **Backward compatibility**
+   * Implement backward compatibility mechanisms
+   * Relates to  ReConfiger.config file
