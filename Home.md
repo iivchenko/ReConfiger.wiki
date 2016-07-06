@@ -1,8 +1,8 @@
 ReConfiger is an add-in for Visual Studio (2013 and 2015) that enables fast switching (using custom templates) of Solution Build configurations.
 
-Settings, Templates and Warnings will be stored in the XML format file [ReConfiger.config](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format). 
+Settings, Templates and Warnings will be stored in the XML format file ReConfiger.config. 
 
-[ReConfiger.config](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) will be stored on the same level with Solution file.
+ReConfiger.config will be stored on the same level with Solution file.
 
 **Pages:**
 * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
