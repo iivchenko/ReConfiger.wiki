@@ -1,0 +1,55 @@
+# Tasks:
+ * **Investigate:**
+   * How to create menus for VS extensions
+   * How to create tool windows for VS extensions
+   * Handle events of Solution [load\unloadОтлов, open\close](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
+   * Read\Write Solution build configuration
+   * How to create VIX package
+   * Do we need install shield installer 
+   * Do VS has wait window?
+ * **Preparations**
+   * Create GIT repository
+   * Add MIT license 
+   * Add Readme
+   * Add .gitignore
+   * Add empty Solution (ReConfiger)
+   * Add add-in project
+   * Add add-in unit tests
+   * :exclamation: VIX installer ?
+   * :exclamation: WiX installer ?
+   * Add StyleCop 
+   * Add CA 
+   * Set Architecture
+   * Add nuget shogunlib
+   * Add nuget nunit
+   * Continuous Integration (CI)
+     * Check and choose good CI
+     * Setup
+        * Solution build 
+        * Unit tests run
+        * Installers build
+ * **Create Templates**
+   * UI
+     * Add main menu "ReConfiger"
+     * Add menu item "Settings" (may be some other name)
+     * Add Templates Window
+     * Add Template Window 
+     * Attache Templates Window to Settings menu item
+   * Backend
+     * Use Repository (XML) from ShogunLib (may be it should be implemented first in ShogunLib and finish article)
+ * **Apply templates**
+   * UI
+     * Добавить пункт меню Apply
+     * Динамически наполнять пунктами меню по имени шаблонов
+     * Пункты меню по имени шаблонов должны 
+       * Запускать окно вейт (или самому создать или заюзать студиевское)
+       * Применять шаблон
+       * Закрывать окно вейт после применеия
+ * **Action on Solution structure changed**
+   * [Solution open/close](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
+   * Runtime changes
+     * Project removed
+     * Project renamed
+     * Project added
+     * Project unloaded
+     * Project loaded
