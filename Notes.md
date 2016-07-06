@@ -1,8 +1,8 @@
-	• Description: 
-		○ Плагин к Visual Studio который позволяет быстро (по редсахранненным шаблонам) изменять конфигурацию билда для Solution.
-		○ Шаблоны и настройки будут храниться в файле ReConfiger.config в XML формате. Файл будет находиться на одном уровне с Solution файлом.
-		○ Формат шаблона (<Template Name="T_1"><Project Id="Guid from Solution" Name="Name from Solution" Build="true"/></Template>)
-		○ Плагин будет представлен как меню в основному меню VS. Меню будет содержать два пункта: настройки (шаблоны), применить шаблоны. Пункт применить шаблоны будет динамическим и будет содержать шаблоны которые можно применить только к текущему Solution.
+**Description**
+ * Add-In for Visual Studio (2013 and 2015) than enables fast switching (using custom templates) of Solution Build configurations.
+ * Шаблоны и настройки будут храниться в файле ReConfiger.config в XML формате. Файл будет находиться на одном уровне с Solution файлом.
+* [ReConfiger.config](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format)
+* Плагин будет представлен как меню в основному меню VS. Меню будет содержать два пункта: настройки (шаблоны), применить шаблоны. Пункт применить шаблоны будет динамическим и будет содержать шаблоны которые можно применить только к текущему Solution.
 	• Release v 1.0
 		○ Tasks:
 			○ Investigate:
