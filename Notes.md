@@ -67,6 +67,7 @@
 			○ Комбобокс на панель
 				○ Если конфигурация галочек меняется не плагином, то поставить в комбобоксе слово (Default)
 			○ Клон шаблона
+   * How to create combobox for VS extensions
 
 Links:
 https://msdn.microsoft.com/en-us/library/envdte.solution.aspx
