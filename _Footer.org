@@ -1,3 +1,0 @@
-#+BEGIN_CENTER
-     Copyright (c) 2016 Shogun
-#+END_CENTER
