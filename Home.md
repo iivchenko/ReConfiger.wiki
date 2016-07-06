@@ -14,3 +14,7 @@ Add-In will be displayed as a set of VS menus. First menu will reside in VS main
 
 Additional materials:
  * [Solution events sample](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
+ * MSDN VS Extension API 
+   * [Solution Interface](https://msdn.microsoft.com/en-us/library/envdte.solution.aspx)
+   * [SolutionBuild Interface](https://msdn.microsoft.com/en-us/library/envdte.solutionbuild.aspx?f=255&MSPPError=-2147217396)
+   * [SolutionConfigurations Interface](https://msdn.microsoft.com/en-us/library/envdte.solutionconfigurations.aspx)
