@@ -11,6 +11,7 @@ Add-In will be displayed as a set of VS menus. First menu will reside in VS main
 * [Notes](https://github.com/iivchenko/ReConfiger/wiki/Notes)
 * Releases planning
   * [v 1.0](https://github.com/iivchenko/ReConfiger/wiki/Release-v-1.0-planning)
+  * [v 1.1](https://github.com/iivchenko/ReConfiger/wiki/Release-v-1.1-planning)
 
 Additional materials:
  * [Solution events sample](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
