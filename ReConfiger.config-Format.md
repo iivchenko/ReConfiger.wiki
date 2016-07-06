@@ -1,6 +1,6 @@
 ```xml
 <?xml version="1.0"?>
-<ReConfiger>
+<ReConfiger Version="1.0">
    <Templates>
       <Template Name="T_1">
          <Project Id="Guid from Solution" Name="Name from Solution" Build="true"/>
