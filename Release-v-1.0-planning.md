@@ -1,5 +1,5 @@
 # Related articles:
-* [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
+* [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format-v-1) 
 * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
 
 # Tasks:
