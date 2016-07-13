@@ -1,3 +1,6 @@
+* [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
+* [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
+
 # Tasks:
  * **Investigate:**
    * How to create menus for VS extensions
