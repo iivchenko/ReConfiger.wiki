@@ -4,6 +4,6 @@
 * Combobox
   * If buld configuration changed set the (Default) as a selected element
 * Clone template
-* Warnings
+* [Warnings](https://github.com/iivchenko/ReConfiger/wiki/Warnings)
 * Backward compatibility
   * Check so it works :exclamation: 
