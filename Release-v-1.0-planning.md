@@ -63,6 +63,11 @@
      * Project loaded
 
 # Tasks v 1.0:
+ * **Investigate:**
+   * Handle Build Configuration events project item set or unset from build
+ * **Mark active template**
+   * After template applied it should be marked in GUI so user can see which template is applied
+   * In case of external change of build configuration unset mark
  * **Backward compatibility**
    * Implement backward compatibility mechanisms
    * Relates to ReConfiger.config file
