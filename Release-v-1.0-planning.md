@@ -43,7 +43,7 @@
      * Attache Templates Window to Settings menu item
    * Backend
      * Use Repository (XML) from ShogunLib (may be it should be implemented first in ShogunLib and finish article)
-       * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
+       * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format-v-1) 
  * **Apply templates**
    * UI
      * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
