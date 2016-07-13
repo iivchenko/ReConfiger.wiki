@@ -1,4 +1,6 @@
-**[Home](https://github.com/iivchenko/ReConfiger/wiki)**
+**General**
+* [Home](https://github.com/iivchenko/ReConfiger/wiki)
+* [TODO](https://github.com/iivchenko/ReConfiger/wiki/TODO)
 
 **User docs:**
 
