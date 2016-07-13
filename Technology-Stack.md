@@ -6,3 +6,4 @@
 * :exclamation: Logger
 * ShogunLib
 * NUnit
+* :exclamation: XML reader/writer
