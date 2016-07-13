@@ -1,3 +1,5 @@
+**[Home](https://github.com/iivchenko/ReConfiger/wiki)**
+
 **User docs:**
 
 **Development docs:**
