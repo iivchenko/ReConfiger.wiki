@@ -2,7 +2,7 @@
 * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format-v-1) 
 * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
 
-# Tasks:
+# Tasks v 0.5:
  * **Investigate:**
    * How to create menus for VS extensions
    * How to create tool windows for VS extensions
@@ -61,6 +61,8 @@
      * Project added
      * Project unloaded
      * Project loaded
+
+# Tasks v 1.0:
  * **Backward compatibility**
    * Implement backward compatibility mechanisms
    * Relates to ReConfiger.config file
