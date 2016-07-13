@@ -9,4 +9,4 @@ Add-In will be displayed as a set of VS menus. First menu will reside in VS main
   * [v 1.0](https://github.com/iivchenko/ReConfiger/wiki/Release-v-1.0-planning)
   * [v 1.1](https://github.com/iivchenko/ReConfiger/wiki/Release-v-1.1-planning)
 
-**Notes**
+**Notes:**
