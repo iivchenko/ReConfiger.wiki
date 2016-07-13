@@ -1,3 +1,4 @@
+# Related articles:
 * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
 * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
 
@@ -34,6 +35,7 @@
         * Installers build
  * **Create Templates**
    * UI
+     * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
      * Add main menu "ReConfiger"
      * Add menu item "Settings" (may be some other name)
      * Add Templates Window
@@ -41,8 +43,10 @@
      * Attache Templates Window to Settings menu item
    * Backend
      * Use Repository (XML) from ShogunLib (may be it should be implemented first in ShogunLib and finish article)
+       * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format) 
  * **Apply templates**
    * UI
+     * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
      * Добавить пункт меню Apply
      * Динамически наполнять пунктами меню по имени шаблонов
      * Пункты меню по имени шаблонов должны 
@@ -59,4 +63,4 @@
      * Project loaded
  * **Backward compatibility**
    * Implement backward compatibility mechanisms
-   * Relates to  ReConfiger.config file
+   * Relates to ReConfiger.config file
