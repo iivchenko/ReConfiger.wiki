@@ -70,4 +70,6 @@
    * In case of external change of build configuration unset mark
  * **Backward compatibility**
    * Implement backward compatibility mechanisms
+   * Config Reader and Writer should be based on the ReConfiger.config version. It should not change format to a new one without permissions
+   * Provide ability to update ReConfiger.config fromat from older to the newer version.
    * Relates to ReConfiger.config file
