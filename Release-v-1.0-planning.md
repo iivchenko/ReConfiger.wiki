@@ -8,7 +8,7 @@
    * How to create tool windows for VS extensions
    * Handle events of Solution [load\unload, open\close](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
    * Read\Write Solution build configuration
-   * How to create VIX package
+   * How to create VSIX package
    * Do we need install shield installer 
    * Do VS has wait window?
  * **Preparations**
@@ -19,7 +19,7 @@
    * Add empty Solution (ReConfiger)
    * Add add-in project
    * Add add-in unit tests
-   * :exclamation: VIX installer ?
+   * :exclamation: VSIX installer ?
    * :exclamation: WiX installer ?
    * Add StyleCop 
    * Add CA 
