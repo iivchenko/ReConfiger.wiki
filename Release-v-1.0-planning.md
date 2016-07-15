@@ -60,6 +60,14 @@
      * Project added
      * Project unloaded
      * Project loaded
+ * **Releasing**
+   * Add release notes file and add to the Add-In manifest
+   * Add license file and add to the Add-In manifest
+   * Create user wiki page and add to the Add-In manifest
+   * Add icons
+     * Help\about
+     * To Extension 
+     * To Extension preview
 
 # Tasks v 1.0:
  * **Investigate:**
@@ -72,3 +80,4 @@
    * Config Reader and Writer should be based on the ReConfiger.config version. It should not change format to a new one without permissions
    * Provide ability to update ReConfiger.config fromat from older to the newer version.
    * Relates to ReConfiger.config file
+ * **Releasing**
