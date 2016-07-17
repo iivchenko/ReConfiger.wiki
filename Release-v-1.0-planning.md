@@ -1,8 +1,9 @@
 # Related articles:
 * [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format-v-1) 
 * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
+* [Warnings](https://github.com/iivchenko/ReConfiger/wiki/Warnings)
 
-# Tasks v 0.5:
+# Tasks v 0.1:
  * **Preparations**
    * [Related issue](https://github.com/iivchenko/ReConfiger/issues/2)
    * Create GIT repository
@@ -55,8 +56,7 @@
    * Create user wiki page and add to the Add-In manifest (user docs: manual, guide)
    * Populate readme with link to the user guide  
  
-
-# Tasks v 1.0:
+# Tasks v 0.2:
  * **Investigate:**
    * Handle Build Configuration events project item set or unset from build
  * **Mark active template**
@@ -68,3 +68,18 @@
    * Provide ability to update ReConfiger.config fromat from older to the newer version.
    * Relates to ReConfiger.config file
  * **Releasing**
+   * Populate release notes in add-in
+   * Populate release notes on wiki
+
+# Tasks v 0.3:
+* **Investigate**
+  * How to create combobox for VS extensions
+* Combobox
+  * If buld configuration changed set the (Default) as a selected element
+* Clone template
+* [Warnings](https://github.com/iivchenko/ReConfiger/wiki/Warnings)
+* Backward compatibility
+  * Check so it works :exclamation: 
+ * **Releasing**
+   * Populate release notes in add-in
+   * Populate release notes on wiki
