@@ -1,8 +1,3 @@
-# Related articles:
-* [ReConfiger.config format](https://github.com/iivchenko/ReConfiger/wiki/ReConfiger.config-Format-v-1) 
-* [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
-* [Warnings](https://github.com/iivchenko/ReConfiger/wiki/Warnings)
-
 # Tasks v 0.1:
  * **Preparations**
    * [Related issue](https://github.com/iivchenko/ReConfiger/issues/2)
