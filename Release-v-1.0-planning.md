@@ -3,33 +3,15 @@
 * [GUI Design](https://github.com/iivchenko/ReConfiger/wiki/GUI-design)
 
 # Tasks v 0.5:
- * **Investigate:**
-   * How to create menus for VS extensions
-   * How to create tool windows for VS extensions
-   * Handle events of Solution [load\unload, open\close](https://github.com/tom-englert/ProjectConfigurationManager/blob/master/ProjectConfigurationManager.Model/Solution.cs#L58)
-   * Read\Write Solution build configuration
-   * How to create VSIX package
-   * Do we need install shield installer 
-   * Do VS has wait window?
  * **Preparations**
+   * [Related issue](https://github.com/iivchenko/ReConfiger/issues/2)
    * Create GIT repository
-   * Add MIT license 
-   * Add license file and add to the Add-In manifest
+   * Add MIT license   
    * Add Readme
    * Add .gitignore
    * Add empty Solution (ReConfiger)
-   * Add add-in project
-   * Add VS package element
-   * Remove key
-   * Add add-in unit tests
-   * Fill VSIX manifest
-     * Add icons
-       * Help\about
-          * To Extension 
-          * To Extension preview
-          * [InstalledProductRegistration("#110", "#112", "1.0", IconResourceID = 400)] // Info on this package for Help/About
-   * :exclamation: VSIX installer ?
-   * :exclamation: WiX installer ?
+   * Add add-in project 
+   * Add add-in unit tests  
    * Add StyleCop 
    * Add CA 
    * Set Architecture
@@ -70,9 +52,9 @@
      * Project unloaded
      * Project loaded
  * **Releasing**
-   * Add release notes file and add to the Add-In manifest  
    * Create user wiki page and add to the Add-In manifest (user docs: manual, guide)
-   
+   * Populate readme with link to the user guide  
+ 
 
 # Tasks v 1.0:
  * **Investigate:**
