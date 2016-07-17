@@ -14,11 +14,20 @@
  * **Preparations**
    * Create GIT repository
    * Add MIT license 
+   * Add license file and add to the Add-In manifest
    * Add Readme
    * Add .gitignore
    * Add empty Solution (ReConfiger)
    * Add add-in project
+   * Add VS package element
+   * Remove key
    * Add add-in unit tests
+   * Fill VSIX manifest
+     * Add icons
+       * Help\about
+          * To Extension 
+          * To Extension preview
+          * [InstalledProductRegistration("#110", "#112", "1.0", IconResourceID = 400)] // Info on this package for Help/About
    * :exclamation: VSIX installer ?
    * :exclamation: WiX installer ?
    * Add StyleCop 
@@ -61,13 +70,9 @@
      * Project unloaded
      * Project loaded
  * **Releasing**
-   * Add release notes file and add to the Add-In manifest
-   * Add license file and add to the Add-In manifest
-   * Create user wiki page and add to the Add-In manifest
-   * Add icons
-     * Help\about
-     * To Extension 
-     * To Extension preview
+   * Add release notes file and add to the Add-In manifest  
+   * Create user wiki page and add to the Add-In manifest (user docs: manual, guide)
+   
 
 # Tasks v 1.0:
  * **Investigate:**
